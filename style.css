@@ -1,0 +1,27 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+.text{
+    display: flex;
+    gap: 50px;
+}
+.fiy{
+    color: white;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    text-align: center;
+}
+.sor{
+    color: white;
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    text-align: center;
+}
+.rty{
+    display: flex;
+    gap: 20px;
+}
